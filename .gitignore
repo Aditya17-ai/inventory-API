@@ -26,3 +26,6 @@ inventory.db
 
 # Env files
 .env
+
+# Node
+node_modules/
